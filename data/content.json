@@ -1,0 +1,25 @@
+{
+  "texts": [
+    {
+      "id": "t1",
+      "title": "A arte de observar",
+      "body": "Ler é, antes de mais nada, um exercício de atenção e silêncio.",
+      "level": 1,
+      "category": "Compreensão",
+      "exercises": [
+        {
+          "id": "e1",
+          "prompt": "Qual é o tema principal do texto?",
+          "options": ["Atenção", "Tecnologia", "Política", "História"],
+          "answer": 0
+        },
+        {
+          "id": "e2",
+          "prompt": "O autor considera a leitura como:",
+          "options": ["Entretenimento", "Exercício de atenção", "Obrigação escolar", "Atividade física"],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
